@@ -1,0 +1,5 @@
+Model,Train Acc,Test Acc,Precision,Recall,F1,ROC-AUC
+Decision Tree (unrestricted),1.0,0.688525,0.666667,0.642857,0.654545,0.685065
+Decision Tree (tuned),0.854772,0.803279,0.863636,0.678571,0.76,0.833333
+Random Forest (default),1.0,0.803279,0.807692,0.75,0.777778,0.899351
+Random Forest (tuned),0.917012,0.786885,0.8,0.714286,0.754717,0.911255

@@ -1,0 +1,5 @@
+Model,Train R2,Test R2,Test MAE ($),Test RMSE ($)
+Linear Regression (Task 3),0.6128,0.6075,45917.1906,62561.9042
+Decision Tree (unrestricted),1.0,0.596,42171.3858,63469.8433
+"Decision Tree (tuned {'max_depth': None, 'min_samples_leaf': 20})",0.7949,0.7183,36557.2456,52996.5715
+Random Forest (100 trees),0.924,0.7868,31016.7655,46104.1686

@@ -1,0 +1,5 @@
+Model,CV Accuracy,± std,CV Recall,CV ROC-AUC
+Decision Tree (unrestricted),0.7549,0.0483,0.7136,0.7517
+"Decision Tree (tuned, nested)",0.7995,0.0544,0.7098,0.8472
+Random Forest (default),0.8177,0.0509,0.7567,0.9125
+"Random Forest (tuned, nested)",0.8293,0.0592,0.7603,0.9162
